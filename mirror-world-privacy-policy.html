@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Mirror World Privacy Policy covering local game data, third-party services, retention, and privacy requests.">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Mirror World Privacy Policy | Chitransh</title>
+</head>
+<body class="privacy-policy-page">
+    <main id="top" class="privacy-page-shell">
+        <div class="privacy-page-topbar">
+            <a class="logo" href="index.html">Chitransh</a>
+            <div class="privacy-page-actions">
+                <a class="btn" href="index.html"><i class="fa-solid fa-arrow-left"></i>&nbsp; Portfolio</a>
+                <a class="btn btn-alt" href="#contact-us"><i class="fa-solid fa-envelope"></i>&nbsp; Privacy requests</a>
+                <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark theme" aria-pressed="false">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+            </div>
+        </div>
+
+        <header class="privacy-page-intro">
+            <span class="section-tag">Mirror World / Privacy</span>
+            <h1>Privacy Policy</h1>
+            <p><strong>Effective date:</strong> December 1, 2026</p>
+            <p>This policy explains how Chitransh ("we" or "the developer") handles information when you play Mirror World (the "Game").</p>
+            <p>The Game stores gameplay progress and preferences on your device. It does not ask you to create an account or submit personal details to play.</p>
+            <div class="privacy-page-actions">
+                <a class="btn" href="mailto:chitranshnishad27@gmail.com?subject=Mirror%20World%20privacy%20request"><i class="fa-solid fa-envelope"></i>&nbsp; Email a privacy request</a>
+                <a class="btn btn-alt" href="#data"><i class="fa-solid fa-arrow-down"></i>&nbsp; Read the policy</a>
+            </div>
+        </header>
+
+        <section class="privacy-card" id="data" aria-labelledby="data-heading">
+            <h2 id="data-heading">1. Information the Game Handles</h2>
+            <p>Mirror World does not require your name, email address, phone number, or account information. The Game does not send its local save data to a server operated by the developer.</p>
+            <p>To provide the game experience, the Game saves information on your device using its local app storage. This can include:</p>
+            <ul>
+                <li>Level progress, completion, scores, stars, and collectibles.</li>
+                <li>In-game inventory, unlocked items, and preferences.</li>
+                <li>Settings such as audio, controls, accessibility, and visual quality.</li>
+            </ul>
+            <p>This information is used to remember your progress and choices between play sessions. It is not sent to the developer by the Game.</p>
+        </section>
+
+        <section class="privacy-card" aria-labelledby="services-heading">
+            <h2 id="services-heading">2. Analytics, Advertising, and Online Services</h2>
+            <p>In the current Game configuration, we do not initialize in-game advertising, analytics, account sign-in, or a developer-operated online service. Unity Analytics and Unity Ads are disabled in the project settings.</p>
+            <p>If you download the Game through an app store, that store and your device platform may independently process information needed to provide their services. Their handling of that information is governed by their own privacy policies. For Google services, see the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.</p>
+            <p>We will update this policy if a future version adds a service that collects or shares player information.</p>
+        </section>
+
+        <section class="privacy-card" aria-labelledby="retention-heading">
+            <h2 id="retention-heading">3. Storage, Retention, and Deletion</h2>
+            <p>Local game data remains on your device until it is removed. You can generally delete it by clearing Mirror World's app storage or uninstalling the Game; available controls depend on your device and operating system.</p>
+            <p>Because the current Game does not maintain a player account or developer-hosted game save, we do not have a server-side game profile to delete. Device or app-store backups, if enabled by you or your platform, are managed by that platform.</p>
+        </section>
+
+        <section class="privacy-card" aria-labelledby="children-heading">
+            <h2 id="children-heading">4. Children's Privacy</h2>
+            <p>The Game does not ask players to provide personal information. We do not knowingly collect personal information from children through Mirror World.</p>
+            <p>If you believe a child has sent personal information to us outside the Game, please contact us. We will review the request and take appropriate steps.</p>
+        </section>
+
+        <section class="privacy-card" aria-labelledby="security-heading">
+            <h2 id="security-heading">5. Security</h2>
+            <p>Gameplay data is stored in the Game's local app storage. Device security, access controls, and backup behavior are provided by your operating system and device. No method of storage can be guaranteed to be completely secure.</p>
+        </section>
+
+        <section class="privacy-card" aria-labelledby="changes-heading">
+            <h2 id="changes-heading">6. Changes to This Policy</h2>
+            <p>We may update this policy when the Game or its data practices change. The revised policy will be posted on this page with a new effective date.</p>
+        </section>
+
+        <section class="privacy-card" id="contact-us" aria-labelledby="contact-heading">
+            <h2 id="contact-heading">7. Contact</h2>
+            <p>For questions or privacy requests about Mirror World, contact:</p>
+            <ul>
+                <li><strong>Developer:</strong> Chitransh</li>
+                <li><strong>Game:</strong> Mirror World</li>
+                <li><strong>Email:</strong> <a href="mailto:chitranshnishad27@gmail.com">chitranshnishad27@gmail.com</a></li>
+            </ul>
+            <div class="privacy-page-actions">
+                <a class="btn" href="mailto:chitranshnishad27@gmail.com?subject=Mirror%20World%20privacy%20request"><i class="fa-solid fa-envelope"></i>&nbsp; Contact the developer</a>
+                <a class="btn btn-alt" href="#top"><i class="fa-solid fa-arrow-up"></i>&nbsp; Back to top</a>
+            </div>
+        </section>
+
+        <p class="privacy-page-footer">Mirror World · Chitransh · Effective December 1, 2026</p>
+    </main>
+
+    <script>
+        const themeToggle = document.getElementById('theme-toggle');
+        const themeIcon = themeToggle.querySelector('i');
+        const storedTheme = localStorage.getItem('portfolio-theme');
+        const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+
+        const setTheme = (theme) => {
+            const isDark = theme === 'dark';
+            document.body.classList.toggle('dark-theme', isDark);
+            themeToggle.setAttribute('aria-pressed', String(isDark));
+            themeToggle.setAttribute('aria-label', isDark ? 'Switch to light theme' : 'Switch to dark theme');
+            themeIcon.className = isDark ? 'fa-solid fa-sun' : 'fa-solid fa-moon';
+            localStorage.setItem('portfolio-theme', theme);
+        };
+
+        setTheme(storedTheme || (prefersDark ? 'dark' : 'light'));
+        themeToggle.addEventListener('click', () => {
+            setTheme(document.body.classList.contains('dark-theme') ? 'light' : 'dark');
+        });
+    </script>
+</body>
+</html>
